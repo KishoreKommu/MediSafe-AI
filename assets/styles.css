@@ -1,0 +1,861 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+html,
+body,
+[class*="css"]{
+    font-family:'Poppins',sans-serif;
+}
+
+/* Main App */
+
+.stApp{
+    background:#F5F7FB;
+    color:#1E293B;
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+    background:linear-gradient(
+        180deg,
+        #2563EB,
+        #1D4ED8,
+        #1E40AF
+    );
+}
+
+section[data-testid="stSidebar"] *{
+    color:white;
+}
+
+/* Sidebar Radio */
+
+.stRadio label{
+    font-weight:500;
+}
+
+/* Titles */
+
+h1{
+    color:#2563EB;
+    font-weight:700;
+}
+
+h2{
+    color:#1E293B;
+    font-weight:600;
+}
+
+h3{
+    color:#334155;
+}
+
+/* Divider */
+
+hr{
+    border:none;
+    border-top:1px solid #E5E7EB;
+}
+
+/* Buttons */
+
+.stButton>button{
+
+    width:100%;
+
+    height:50px;
+
+    border-radius:12px;
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.stButton>button:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+}
+
+/* Inputs */
+
+.stTextInput input{
+
+    border-radius:10px;
+
+    border:1px solid #CBD5E1;
+
+}
+
+.stNumberInput input{
+
+    border-radius:10px;
+
+}
+
+.stSelectbox div{
+
+    border-radius:10px;
+
+}
+
+/* Multiselect */
+
+.stMultiSelect{
+
+    border-radius:10px;
+
+}
+
+/* Cards */
+
+.card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.08);
+
+    margin-bottom:20px;
+
+}
+
+/* Metric */
+
+div[data-testid="metric-container"]{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    border:1px solid #E5E7EB;
+
+    box-shadow:
+
+    0 8px 20px rgba(0,0,0,.06);
+
+}
+
+/* Success */
+
+.success-card{
+
+    background:#ECFDF5;
+
+    border-left:8px solid #10B981;
+
+}
+
+/* Warning */
+
+.warning-card{
+
+    background:#FFF7ED;
+
+    border-left:8px solid #F59E0B;
+
+}
+
+/* Danger */
+
+.danger-card{
+
+    background:#FEF2F2;
+
+    border-left:8px solid #EF4444;
+
+}
+
+/* Info */
+
+.info-card{
+
+    background:#EFF6FF;
+
+    border-left:8px solid #2563EB;
+
+}
+
+/* Tables */
+
+table{
+
+    border-collapse:collapse;
+
+    width:100%;
+
+}
+
+th{
+
+    background:#2563EB;
+
+    color:white;
+
+    padding:12px;
+
+}
+
+td{
+
+    padding:12px;
+
+    border-bottom:1px solid #E5E7EB;
+
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563EB;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#E5E7EB;
+
+}
+
+/* Images */
+
+img{
+
+    border-radius:12px;
+
+}
+
+/* Footer */
+
+.footer{
+
+    text-align:center;
+
+    padding:20px;
+
+    color:#64748B;
+
+}
+
+/* Hover Card */
+
+.card:hover{
+
+    transform:translateY(-4px);
+
+    transition:.3s;
+
+    box-shadow:
+
+    0 15px 30px rgba(0,0,0,.12);
+
+}
+
+/* Success Box */
+
+.green-box{
+
+    background:#10B981;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:12px;
+
+}
+
+/* Warning Box */
+
+.orange-box{
+
+    background:#F59E0B;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:12px;
+
+}
+
+/* Error Box */
+
+.red-box{
+
+    background:#EF4444;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:12px;
+
+}
+
+/* Blue Box */
+
+.blue-box{
+
+    background:#2563EB;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:12px;
+
+}
+
+/* Patient Card */
+
+.patient-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    border-left:8px solid #2563EB;
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.08);
+
+}
+
+/* Prediction Card */
+
+.prediction-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    border-left:8px solid #10B981;
+
+}
+
+/* Interaction Card */
+
+.interaction-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    border-left:8px solid #EF4444;
+
+}
+
+
+.hero{
+
+    background:linear-gradient(135deg,#2563EB,#3B82F6);
+
+    color:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    margin-bottom:25px;
+
+    box-shadow:0 15px 30px rgba(37,99,235,.25);
+
+}
+
+.hero h1{
+
+    color:white;
+
+    margin-bottom:10px;
+
+}
+
+.hero p{
+
+    color:#E2E8F0;
+
+    font-size:18px;
+
+}
+
+/* -------------------------------
+   Dashboard Cards
+--------------------------------*/
+
+.dashboard-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    transition:.3s;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+    border-top:5px solid #2563EB;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 35px rgba(0,0,0,.15);
+
+}
+
+/* -------------------------------
+   Medicine Card
+--------------------------------*/
+
+.medicine-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    margin-bottom:20px;
+
+    border-left:8px solid #10B981;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+}
+
+.medicine-card h3{
+
+    color:#2563EB;
+
+}
+
+/* -------------------------------
+   Side Effect Card
+--------------------------------*/
+
+.sideeffect-card{
+
+    background:#FEF2F2;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    border-left:8px solid #EF4444;
+
+}
+
+/* -------------------------------
+   Drug Interaction
+--------------------------------*/
+
+.interaction-safe{
+
+    background:#ECFDF5;
+
+    border-left:8px solid #10B981;
+
+    padding:18px;
+
+    border-radius:15px;
+
+}
+
+.interaction-medium{
+
+    background:#FFF7ED;
+
+    border-left:8px solid #F59E0B;
+
+    padding:18px;
+
+    border-radius:15px;
+
+}
+
+.interaction-high{
+
+    background:#FEF2F2;
+
+    border-left:8px solid #EF4444;
+
+    padding:18px;
+
+    border-radius:15px;
+
+}
+
+/* -------------------------------
+   Severity Badges
+--------------------------------*/
+
+.badge{
+
+    padding:8px 15px;
+
+    border-radius:50px;
+
+    color:white;
+
+    font-weight:600;
+
+    display:inline-block;
+
+}
+
+.badge-low{
+
+    background:#10B981;
+
+}
+
+.badge-medium{
+
+    background:#F59E0B;
+
+}
+
+.badge-high{
+
+    background:#EF4444;
+
+}
+
+/* -------------------------------
+   Analytics Cards
+--------------------------------*/
+
+.analytics-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+/* -------------------------------
+   Progress Bar
+--------------------------------*/
+
+.progress{
+
+    width:100%;
+
+    background:#E2E8F0;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    height:12px;
+
+    background:#2563EB;
+
+}
+
+/* -------------------------------
+   Search Box
+--------------------------------*/
+
+.search-box{
+
+    background:white;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+
+}
+
+/* -------------------------------
+   Glass Effect
+--------------------------------*/
+
+.glass{
+
+    background:rgba(255,255,255,.65);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.3);
+
+}
+
+/* -------------------------------
+   Fade Animation
+--------------------------------*/
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.fade{
+
+    animation:fadeIn .8s ease;
+
+}
+
+/* -------------------------------
+   Floating Animation
+--------------------------------*/
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-6px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.float{
+
+    animation:floating 3s infinite;
+
+}
+
+/* -------------------------------
+   Navigation Cards
+--------------------------------*/
+
+.nav-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    text-align:center;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+}
+
+.nav-card:hover{
+
+    background:#2563EB;
+
+    color:white;
+
+}
+
+/* -------------------------------
+   Report Card
+--------------------------------*/
+
+.report-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    border-left:8px solid #2563EB;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+}
+
+/* -------------------------------
+   Footer
+--------------------------------*/
+
+.footer{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    color:#64748B;
+
+    font-size:14px;
+
+}
+
+/* -------------------------------
+   Responsive
+--------------------------------*/
+
+@media(max-width:900px){
+
+.dashboard-card{
+
+margin-bottom:20px;
+
+}
+
+.hero{
+
+padding:20px;
+
+}
+
+.hero h1{
+
+font-size:28px;
+
+}
+
+}
+
+/* -------------------------------
+   Dark Theme Support
+--------------------------------*/
+
+.dark{
+
+    background:#0F172A;
+
+    color:white;
+
+}
+
+.dark .dashboard-card,
+
+.dark .medicine-card,
+
+.dark .report-card,
+
+.dark .patient-card{
+
+    background:#1E293B;
+
+    color:white;
+
+}
+
+.dark h1,
+
+.dark h2,
+
+.dark h3{
+
+    color:white;
+
+}
+
+/* -------------------------------
+   Hover Glow
+--------------------------------*/
+
+.glow:hover{
+
+    box-shadow:0 0 25px rgba(37,99,235,.4);
+
+}
+
+/* -------------------------------
+   Rounded Images
+--------------------------------*/
+
+.round-image{
+
+    border-radius:50%;
+
+    border:4px solid #2563EB;
+
+}
+
+/* -------------------------------
+   Shadow Utilities
+--------------------------------*/
+
+.shadow-sm{
+
+    box-shadow:0 5px 10px rgba(0,0,0,.08);
+
+}
+
+.shadow-lg{
+
+    box-shadow:0 20px 35px rgba(0,0,0,.15);
+
+}
